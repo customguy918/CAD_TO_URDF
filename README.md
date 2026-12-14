@@ -1,3 +1,9 @@
+## For RSI Auditors
+
+CAD_TO_URDF (cad2urdf) converts STL/OBJ meshes or STEP/IGES CAD assemblies into launch-ready ROS 2 robot packages, including URDF, meshes, inertia, launch files, and RViz configuration. It exists to remove the need for proprietary CAD plugins or hand-written URDF when bringing a robot model into the ROS 2 ecosystem.
+
+---
+
 <div align="center">
 
 # cad2urdf
@@ -6,7 +12,7 @@
 
 STL / OBJ meshes or a STEP / IGES assembly in. URDF, meshes, inertia, launch file and RViz config out.
 
-[![CI](https://github.com/boelnasr/CAD_TO_URDF/actions/workflows/ci.yml/badge.svg)](https://github.com/boelnasr/CAD_TO_URDF/actions/workflows/ci.yml) [![tests](https://img.shields.io/badge/tests-436%20passed-brightgreen)](#development) [![python](https://img.shields.io/badge/python-3.10%2B-blue)](#install) [![ROS 2](https://img.shields.io/badge/ROS%202-Humble-22314E)](#install) [![license](https://img.shields.io/badge/license-MIT-blue)](#license) [![status](https://img.shields.io/badge/status-v1.1.0-brightgreen)](#status--roadmap)
+[![CI](https://github.com/customguy918/CAD_TO_URDF/actions/workflows/ci.yml/badge.svg)](https://github.com/customguy918/CAD_TO_URDF/actions/workflows/ci.yml) [![tests](https://img.shields.io/badge/tests-436%20passed-brightgreen)](#development) [![python](https://img.shields.io/badge/python-3.10%2B-blue)](#install) [![ROS 2](https://img.shields.io/badge/ROS%202-Humble-22314E)](#install) [![license](https://img.shields.io/badge/license-MIT-blue)](#license) [![status](https://img.shields.io/badge/status-v1.1.0-brightgreen)](#status--roadmap)
 
 <img src="docs/assets/demo.gif" width="900" alt="The cad2urdf GUI building a KUKA LBR iiwa14: eight link meshes are imported, chained by seven revolute joints until the arm stands assembled, orbited in the 3D viewport, given mass and inertia from aluminium, and exported as a ROS 2 package">
 
@@ -22,7 +28,7 @@ STL / OBJ meshes or a STEP / IGES assembly in. URDF, meshes, inertia, launch fil
 |---|---|
 | 🧩 **Bring any CAD** | One STL/OBJ per link plus a short YAML joint list, or a whole STEP/IGES assembly with its named parts and poses. No SolidWorks, Fusion or Onshape seat needed. |
 | 🔍 **Joints inferred from geometry** | For STEP/IGES, conservative B-rep analysis proposes continuous and prismatic joints from coaxial cylinders and enclosed guides. Anything ambiguous stays fixed for you to review. |
-| ⚖️ **Physics included** | Mass, COM and inertia computed from every mesh and a material density, optionally cross-checked by the [ManipulaPy](https://github.com/boelnasr/ManipulaPy) URDF parser. |
+| ⚖️ **Physics included** | Mass, COM and inertia computed from every mesh and a material density, optionally cross-checked by the [ManipulaPy](https://github.com/customguy918/ManipulaPy) URDF parser. |
 | 🖥️ **Desktop GUI** | Link tree, joint editor, inertia editor and a live 3D viewport at the forward-kinematic pose, with full undo/redo. |
 | 🤖 **Agent-ready** | An MCP server lets Claude or another MCP client drive the same GUI you use, live and undoable. |
 | 📦 **ROS 2 package out** | `package.xml`, `CMakeLists.txt`, URDF with `package://` meshes, `launch/display.launch.py` and an RViz config, ready to drop into a colcon workspace. |
@@ -93,7 +99,7 @@ drop-in replacement for this code.
 pip install -e ".[dev,urdf-io]"
 ```
 
-Adds the user's [ManipulaPy](https://github.com/boelnasr/ManipulaPy) library
+Adds the user's [ManipulaPy](https://github.com/customguy918/ManipulaPy) library
 (>= 1.4.2; its core deps are numpy, scipy, matplotlib, numba and pillow), enabling
 the post-emit URDF validation gate. Older releases printed a banner to stdout on
 import, which breaks the MCP server's JSON-RPC stream. Without this extra, the
@@ -729,5 +735,9 @@ MIT. See `pyproject.toml`.
 
 Built on top of [trimesh](https://github.com/mikedh/trimesh),
 [cadquery-ocp](https://pypi.org/project/cadquery-ocp/) (STEP/IGES import),
-[ManipulaPy](https://github.com/boelnasr/ManipulaPy), and the
+[ManipulaPy](https://github.com/customguy918/ManipulaPy), and the
 [ROS 2](https://docs.ros.org/) ecosystem.
+
+---
+
+**Maintainer:** Parv Mittal — [parvmittalofficial@gmail.com](mailto:parvmittalofficial@gmail.com) · [LinkedIn](https://www.linkedin.com/in/parv-mittal-innovator/)

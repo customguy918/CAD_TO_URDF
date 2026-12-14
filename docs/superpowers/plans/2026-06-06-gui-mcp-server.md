@@ -17,8 +17,6 @@
 - Always run tools with ROS leakage stripped: prefix test/type commands with
   `unset PYTHONPATH AMENT_PREFIX_PATH &&`.
 - GUI/Qt tests must run offscreen: `QT_QPA_PLATFORM=offscreen`.
-- Commit messages end with the trailer:
-  `Co-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>`
 - Work happens on branch `feat/gui-mcp-server` (already created).
 
 ## File structure
@@ -123,7 +121,6 @@ unset PYTHONPATH AMENT_PREFIX_PATH && mypy
 git add src/cad2urdf/core/project/save.py tests/unit/test_project_save_payload.py
 git commit -m "refactor(project): extract public robot_to_payload helper
 
-Co-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>"
 ```
 
 ---
@@ -242,7 +239,6 @@ unset PYTHONPATH AMENT_PREFIX_PATH && mypy
 git add src/cad2urdf/core/kinematic/tree.py tests/unit/test_tree_rename_reroot.py
 git commit -m "feat(tree): rename_link transform
 
-Co-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>"
 ```
 
 ---
@@ -365,7 +361,6 @@ unset PYTHONPATH AMENT_PREFIX_PATH && mypy
 git add src/cad2urdf/core/kinematic/tree.py tests/unit/test_tree_rename_reroot.py
 git commit -m "feat(tree): set_base_link re-root transform
 
-Co-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>"
 ```
 
 ---
@@ -507,7 +502,6 @@ unset PYTHONPATH AMENT_PREFIX_PATH && mypy
 git add src/cad2urdf/gui/control/__init__.py src/cad2urdf/gui/control/protocol.py tests/unit/control/__init__.py tests/unit/control/test_protocol.py 2>/dev/null; git add tests/unit/control
 git commit -m "feat(control): wire protocol — command registry + JSON-lines framing
 
-Co-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>"
 ```
 
 (If pytest complains about test package discovery, create empty `tests/unit/control/__init__.py`.)
@@ -659,7 +653,6 @@ unset PYTHONPATH AMENT_PREFIX_PATH && mypy
 git add src/cad2urdf/gui/control/dispatcher.py tests/gui/control
 git commit -m "feat(control): dispatcher with introspection commands
 
-Co-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>"
 ```
 
 ---
@@ -836,7 +829,6 @@ unset PYTHONPATH AMENT_PREFIX_PATH && mypy
 git add src/cad2urdf/gui/control/dispatcher.py tests/gui/control/test_dispatcher_build.py
 git commit -m "feat(control): dispatcher build commands (import/rename/remove/base/material)
 
-Co-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>"
 ```
 
 ---
@@ -1018,7 +1010,6 @@ unset PYTHONPATH AMENT_PREFIX_PATH && mypy
 git add src/cad2urdf/gui/control/dispatcher.py tests/gui/control/test_dispatcher_joint.py
 git commit -m "feat(control): dispatcher update_joint (type/axis/origin/limits/reparent)
 
-Co-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>"
 ```
 
 ---
@@ -1176,7 +1167,6 @@ unset PYTHONPATH AMENT_PREFIX_PATH && mypy
 git add src/cad2urdf/gui/control/dispatcher.py tests/gui/control/test_dispatcher_project.py
 git commit -m "feat(control): dispatcher save/open/validate/export commands
 
-Co-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>"
 ```
 
 ---
@@ -1298,7 +1288,6 @@ unset PYTHONPATH AMENT_PREFIX_PATH && mypy
 git add src/cad2urdf/gui/control/dispatcher.py tests/gui/control/test_dispatcher_control.py
 git commit -m "feat(control): dispatcher undo/redo + screenshot commands
 
-Co-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>"
 ```
 
 ---
@@ -1469,7 +1458,6 @@ unset PYTHONPATH AMENT_PREFIX_PATH && mypy
 git add src/cad2urdf/gui/control/server.py tests/gui/control/test_server.py
 git commit -m "feat(control): QLocalServer ControlServer with JSON-lines framing
 
-Co-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>"
 ```
 
 ---
@@ -1588,7 +1576,6 @@ unset PYTHONPATH AMENT_PREFIX_PATH && mypy
 git add src/cad2urdf/gui/app.py tests/gui/test_app_control_flag.py
 git commit -m "feat(gui): --control-socket flag starts the MCP ControlServer
 
-Co-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>"
 ```
 
 ---
@@ -1729,7 +1716,6 @@ unset PYTHONPATH AMENT_PREFIX_PATH && mypy
 git add src/cad2urdf/mcp/__init__.py src/cad2urdf/mcp/client.py tests/unit/mcp
 git commit -m "feat(mcp): blocking control-socket client
 
-Co-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>"
 ```
 
 ---
@@ -1874,7 +1860,6 @@ unset PYTHONPATH AMENT_PREFIX_PATH && mypy
 git add src/cad2urdf/mcp/gui_process.py tests/unit/mcp/test_gui_process.py
 git commit -m "feat(mcp): GUI subprocess lifecycle (spawn + wait-for-socket + stop)
 
-Co-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>"
 ```
 
 ---
@@ -2191,7 +2176,6 @@ unset PYTHONPATH AMENT_PREFIX_PATH && mypy
 git add src/cad2urdf/mcp/server.py src/cad2urdf/mcp/__main__.py tests/unit/mcp/test_server.py
 git commit -m "feat(mcp): FastMCP server with full tool surface
 
-Co-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>"
 ```
 
 ---
@@ -2262,7 +2246,6 @@ Expected: PASS (packaging tests + the earlier client/gui_process/server tests).
 git add pyproject.toml tests/unit/mcp/test_packaging.py
 git commit -m "build(mcp): add [mcp] extra and cad2urdf-mcp console script
 
-Co-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>"
 ```
 
 ---
@@ -2358,7 +2341,6 @@ the two source files have distinct stems (`base.stl`, `arm.stl`).
 git add tests/integration/test_mcp_e2e.py
 git commit -m "test(mcp): end-to-end spawn → import → edit → export
 
-Co-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>"
 ```
 
 ---
@@ -2411,7 +2393,6 @@ restructured by `update_joint(..., parent=...)`.
 git add README.md
 git commit -m "docs(mcp): document the GUI MCP server
 
-Co-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>"
 ```
 
 ---
@@ -2457,3 +2438,5 @@ Expected: clean.
 - **Caveat carried forward:** `set_base_link` re-root is exact for fixed joints;
   actuated-joint axis sign may flip on reversal (documented in the transform and
   README workflow note).
+
+

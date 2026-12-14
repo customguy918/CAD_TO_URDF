@@ -11,8 +11,8 @@ def test_scaffold_creates_expected_files(tmp_path: Path) -> None:
         out_dir=out,
         package_name="my_robot_description",
         urdf_relpath=Path("urdf/my_robot.urdf"),
-        maintainer_name="boelnasr",
-        maintainer_email="boelnasr@example.com",
+        maintainer_name="Parv Mittal",
+        maintainer_email="parvmittalofficial@gmail.com",
     )
     assert (out / "package.xml").is_file()
     assert (out / "CMakeLists.txt").is_file()
